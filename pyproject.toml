@@ -1,0 +1,8 @@
+[project]
+name = "fibonacci"
+version = "1.0.2"
+description = "fibonacci"
+readme = "README.md"
+requires-python = ">=3.15"
+dependencies = [
+]

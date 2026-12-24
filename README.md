@@ -1,5 +1,12 @@
 ## Fibonacci
 
+	 version: 1.0.2
+	 author: Joan A. Pinol
+	 author_nickname:  japinol
+	 author_gitHub: japinol7
+	 Python requires: 3.15 or greater
+
+---
     Benchmarks some algorithms that calculate elements of the Fibonacci sequence.
 	The Fibonacci sequence:  0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, ...
 	Where:
@@ -12,13 +19,6 @@
     Most algorithms contained here do not expect negative numbers;
     so, if a negative number is supplied their behavior is undefined.
 
-	version: 1.0.1
-	author: Joan A. Pinol
-	author_nickname:  japinol
-	author_gitHub: japinol7
-	author_twitter: @japinol
-	Python requires: 3.6 or greater.
-	Python versions tested: 3.7.3 64bits under Windows 10
 
 ## Scripts:
 
@@ -64,3 +64,15 @@
                 An iterative programming solution.
         	2. fib_sum2_ite.py
                 An iterative programming solution using a list in the very algorithm.
+
+
+#### Examples of usage:
+
+1. Clone this repository to your local system.
+2. Navigate to the project folder in your terminal.
+3. Run the programs: <br />
+   $ python fib_n_term.py
+   $ python fib_sequence.py
+   $ python fib_n_sum.py
+
+.
